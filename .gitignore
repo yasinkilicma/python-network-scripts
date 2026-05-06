@@ -1,0 +1,29 @@
+# OS
+.DS_Store
+*.pyc
+__pycache__/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Backups
+backups/
+*.cfg
+*.conf
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Credentials
+devices.json
+*.json
+!devices.json.example
+
+# Reports
+*.html
+*.csv
+*.xlsx
